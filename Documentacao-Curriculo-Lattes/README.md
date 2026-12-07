@@ -180,19 +180,22 @@ erDiagram
 > Diagrama **conceitual**, derivado das funções de leitura do `getLattes` (`getDadosGerais`, `getArtigosPublicados`, `getAtuacoesProfissionais`, `getBancasMestrado` etc.). Não representa o esquema real do banco.
 
 ---
-
 ## 4. Apresentação (capturas de tela)
 
-Adicione aqui as capturas feitas por você na pasta `assets/`:
+### Página inicial da Plataforma Lattes
+![Página inicial](assets/01-home.png)
 
-| Tela | Imagem |
-|---|---|
-| Página inicial da Plataforma Lattes | `![Home](assets/01-home.png)` |
-| Cadastro | `![Cadastro](assets/02-cadastro.png)` |
-| Login (CNPq / Gov.br) | `![Login](assets/03-login.png)` |
-| Edição do currículo | `![Edição](assets/04-edicao.png)` |
-| Exportação XML | `![XML](assets/05-xml.png)` |
+### Cadastro no Currículo Lattes
+![Cadastro](assets/02-cadastro.png)
 
+### Login (CPF ou Gov.br)
+![Login](assets/03-login.png)
+
+### Edição do currículo
+![Edição](assets/04-edicao.png)
+
+### Exportação do XML
+![Exportação do XML](assets/05-xml.png)
 ---
 
 ## 5. Limitações e melhorias sugeridas
