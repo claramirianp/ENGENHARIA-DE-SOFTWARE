@@ -5,13 +5,20 @@ Repositório com as atividades, trabalhos e materiais de estudo da disciplina de
 - **Professor:** João Pedro Santos
 
 ## Conteúdo
-
-- **Modelagem UML:** diagramas de atividades, classes e sequência.
-- **Processos e modelos de desenvolvimento:** estudos e apresentações.
-- **Documentação de sistemas:** README com diagramas Mermaid, como a do Currículo Lattes.
-- **Exercícios e atividades** da disciplina.
+| Atividade | Descrição |
+|---|---|
+| [Documentação do Currículo Lattes](./Documentacao-Curriculo-Lattes) | Documentação de um sistema sem documentação: diagramas Mermaid, funcionamento, detalhes técnicos públicos e capturas de tela. Feita em grupo (Clara Mirian, Isabella Lobo, Jean Victor, Robert Goncalves e Ricardo Cosme). |
 
 ## Estrutura
+```
+ENGENHARIA-DE-SOFTWARE/
+├── README.md
+└── Documentacao-Curriculo-Lattes/
+    ├── README.md
+    └── assets/
+        ├── arquitetura.svg
+        └── 01-home.png ... 05-xml.png
+```
 
 
 ## Ferramentas
